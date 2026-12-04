@@ -1,3 +1,7 @@
+## Game architecture
+
+- Keep SMASHDOWN's gameplay, markup, styles, and avatar in `src/game`; the TanStack home route only mounts the original bootstrap so game code stays independent of the app shell.
+
 <!-- LOVABLE:BEGIN -->
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting

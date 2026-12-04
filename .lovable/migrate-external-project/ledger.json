@@ -1,0 +1,44 @@
+[
+  {
+    "capability": "SMASHDOWN voxel game code and gameplay",
+    "source": "src/game/{smashdown.js,avatar.js,markup.ts,smashdown.css}",
+    "outcome": "Preserved byte-for-byte and mounted at /",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "Home route and runtime initialization",
+    "source": "src/main.tsx, src/App.tsx, index.html",
+    "outcome": "Original App component runs from the TanStack Start home route",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "Fonts, icon, and standalone HTML build",
+    "source": "index.html, public/icon.svg, public/smashdown.html",
+    "outcome": "Metadata, Press Start 2P, icon, and standalone game HTML preserved",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "Local settings persistence",
+    "source": "src/game/smashdown.js localStorage key smashdown-settings-v1",
+    "outcome": "Settings stay on the player's device with the original storage key",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "Database, records, accounts, authorization, external APIs, payments, email, webhooks, schedules",
+    "source": "Full source inspection",
+    "outcome": "No such production capabilities are present in the archive",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "Browser playtests and production smoke checks",
+    "source": "tests/playtest.mjs, tests/production-smoke.mjs",
+    "outcome": "Supplied checks preserved; a browser check confirmed loading, movement, camera toggle, settings, persistence, and no errors",
+    "status": "partially_verified",
+    "next_action": "The original fixed-timing playtest is too strict for this sandbox's software renderer at about 4 FPS"
+  }
+]
